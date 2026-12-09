@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <rect width="1200" height="900" fill="#0d0d0d"/>
+  <defs>
+    <radialGradient id="g5" cx="0.5" cy="0.3" r="0.7">
+      <stop offset="0%" stop-color="#e5a4af" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0d0d0d" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#g5)"/>
+
+  <rect x="90" y="100" width="1020" height="700" rx="28" fill="#131313" stroke="#2a2a2a" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="146" y="166" fill="#e5a4af" font-family="monospace" font-size="13" letter-spacing="2.5">INTERACTIVE ENTERTAINMENT</text>
+  <text x="146" y="218" fill="#f0e9f0" font-family="sans-serif" font-size="36" font-weight="700">Web-Based Game Portal</text>
+
+  <!-- Featured Hero Banner -->
+  <rect x="146" y="254" width="908" height="230" rx="22" fill="#1b1718" stroke="#e5a4af" stroke-opacity="0.35"/>
+  <text x="186" y="314" fill="#e5a4af" font-family="monospace" font-size="12" letter-spacing="2">FEATURED TITLE · INSTANT WEB PLAY</text>
+  <text x="186" y="366" fill="#f0e9f0" font-family="sans-serif" font-size="32" font-weight="700">Play Directly in Browser</text>
+  <text x="186" y="400" fill="#a09f9c" font-family="sans-serif" font-size="15">Unified hub for interactive web games, leaderboards &amp; player sessions</text>
+  <rect x="186" y="422" width="152" height="40" rx="20" fill="#f0e9f0"/>
+  <text x="262" y="447" fill="#0b0b0b" font-family="sans-serif" font-size="13" font-weight="700" text-anchor="middle">Launch Game</text>
+
+  <!-- Decorative Controller / Emblem -->
+  <circle cx="920" cy="368" r="76" fill="#e5a4af" fill-opacity="0.12" stroke="#e5a4af" stroke-opacity="0.4"/>
+  <polygon points="902,340 952,368 902,396" fill="#e5a4af"/>
+
+  <!-- Game Grid Row -->
+  <rect x="146" y="514" width="284" height="236" rx="18" fill="#181818" stroke="#262626"/>
+  <rect x="166" y="534" width="244" height="128" rx="12" fill="#222"/>
+  <text x="166" y="694" fill="#f0e9f0" font-family="sans-serif" font-size="16" font-weight="700">Arcade Runner</text>
+  <text x="166" y="720" fill="#8a8986" font-family="monospace" font-size="11">ACTION · BROWSER</text>
+
+  <rect x="458" y="514" width="284" height="236" rx="18" fill="#181818" stroke="#262626"/>
+  <rect x="478" y="534" width="244" height="128" rx="12" fill="#222"/>
+  <text x="478" y="694" fill="#f0e9f0" font-family="sans-serif" font-size="16" font-weight="700">Trivia Arena</text>
+  <text x="478" y="720" fill="#8a8986" font-family="monospace" font-size="11">MULTIPLAYER · LIVE</text>
+
+  <rect x="770" y="514" width="284" height="236" rx="18" fill="#181818" stroke="#262626"/>
+  <rect x="790" y="534" width="244" height="128" rx="12" fill="#222"/>
+  <text x="790" y="694" fill="#f0e9f0" font-family="sans-serif" font-size="16" font-weight="700">Quest Chronicles</text>
+  <text x="790" y="720" fill="#8a8986" font-family="monospace" font-size="11">ADVENTURE · HTML5</text>
+</svg>

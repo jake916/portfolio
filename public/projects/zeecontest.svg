@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <rect width="1200" height="900" fill="#0d0d0d"/>
+  <defs>
+    <radialGradient id="g2" cx="0.2" cy="0.2" r="0.8">
+      <stop offset="0%" stop-color="#e5a4af" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0d0d0d" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#g2)"/>
+
+  <!-- Main Voting Stage Frame -->
+  <rect x="90" y="100" width="1020" height="700" rx="28" fill="#141414" stroke="#2a2a2a" stroke-width="2"/>
+
+  <!-- Top Bar -->
+  <text x="142" y="166" fill="#e5a4af" font-family="monospace" font-size="13" letter-spacing="2.5">ZEECONTEST · LIVE VOTING</text>
+  <rect x="902" y="142" width="156" height="34" rx="17" fill="#132a22" stroke="#10b981" stroke-opacity="0.45"/>
+  <circle cx="924" cy="159" r="5" fill="#34d399"/>
+  <text x="988" y="164" fill="#6ee7b7" font-family="monospace" font-size="12" text-anchor="middle">POLLS OPEN</text>
+
+  <text x="142" y="226" fill="#f0e9f0" font-family="sans-serif" font-size="38" font-weight="700">Live Competition Leaderboard</text>
+  <text x="142" y="258" fill="#9a9996" font-family="sans-serif" font-size="16">Real-time audience participation, contestant profiles &amp; verified vote tallies</text>
+
+  <!-- Contestant Cards -->
+  <rect x="142" y="304" width="290" height="316" rx="20" fill="#1a1a1a" stroke="#e5a4af" stroke-opacity="0.45" stroke-width="1.5"/>
+  <rect x="166" y="328" width="242" height="128" rx="14" fill="#231c1e"/>
+  <circle cx="287" cy="392" r="36" fill="#e5a4af" fill-opacity="0.25" stroke="#e5a4af"/>
+  <text x="287" y="400" fill="#f0e9f0" font-family="sans-serif" font-size="22" font-weight="700" text-anchor="middle">#01</text>
+  <text x="166" y="492" fill="#f0e9f0" font-family="sans-serif" font-size="18" font-weight="700">Finalist Alpha</text>
+  <text x="166" y="518" fill="#e5a4af" font-family="monospace" font-size="13">42,810 votes · 44%</text>
+  <rect x="166" y="536" width="242" height="8" rx="4" fill="#262626"/>
+  <rect x="166" y="536" width="184" height="8" rx="4" fill="#e5a4af"/>
+  <rect x="166" y="564" width="242" height="36" rx="18" fill="#f0e9f0"/>
+  <text x="287" y="587" fill="#0b0b0b" font-family="sans-serif" font-size="13" font-weight="700" text-anchor="middle">Cast Vote</text>
+
+  <rect x="456" y="304" width="290" height="316" rx="20" fill="#181818" stroke="#282828"/>
+  <rect x="480" y="328" width="242" height="128" rx="14" fill="#1f1f1f"/>
+  <circle cx="601" cy="392" r="36" fill="#2c2c2c" stroke="#444"/>
+  <text x="601" y="400" fill="#deddd9" font-family="sans-serif" font-size="22" font-weight="700" text-anchor="middle">#02</text>
+  <text x="480" y="492" fill="#f0e9f0" font-family="sans-serif" font-size="18" font-weight="700">Finalist Nova</text>
+  <text x="480" y="518" fill="#a09f9c" font-family="monospace" font-size="13">31,420 votes · 32%</text>
+  <rect x="480" y="536" width="242" height="8" rx="4" fill="#262626"/>
+  <rect x="480" y="536" width="134" height="8" rx="4" fill="#a09f9c"/>
+  <rect x="480" y="564" width="242" height="36" rx="18" fill="#242424" stroke="#363636"/>
+  <text x="601" y="587" fill="#f0e9f0" font-family="sans-serif" font-size="13" font-weight="600" text-anchor="middle">Cast Vote</text>
+
+  <rect x="770" y="304" width="290" height="316" rx="20" fill="#181818" stroke="#282828"/>
+  <rect x="794" y="328" width="242" height="128" rx="14" fill="#1f1f1f"/>
+  <circle cx="915" cy="392" r="36" fill="#2c2c2c" stroke="#444"/>
+  <text x="915" y="400" fill="#deddd9" font-family="sans-serif" font-size="22" font-weight="700" text-anchor="middle">#03</text>
+  <text x="794" y="492" fill="#f0e9f0" font-family="sans-serif" font-size="18" font-weight="700">Finalist Pulse</text>
+  <text x="794" y="518" fill="#a09f9c" font-family="monospace" font-size="13">23,190 votes · 24%</text>
+  <rect x="794" y="536" width="242" height="8" rx="4" fill="#262626"/>
+  <rect x="794" y="536" width="96" height="8" rx="4" fill="#707070"/>
+  <rect x="794" y="564" width="242" height="36" rx="18" fill="#242424" stroke="#363636"/>
+  <text x="915" y="587" fill="#f0e9f0" font-family="sans-serif" font-size="13" font-weight="600" text-anchor="middle">Cast Vote</text>
+
+  <!-- Bottom Metrics Strip -->
+  <rect x="142" y="656" width="918" height="96" rx="18" fill="#181818" stroke="#262626"/>
+  <text x="178" y="696" fill="#8a8986" font-family="monospace" font-size="11">TOTAL VERIFIED VOTES</text>
+  <text x="178" y="728" fill="#f0e9f0" font-family="sans-serif" font-size="24" font-weight="700">97,420+</text>
+
+  <text x="510" y="696" fill="#8a8986" font-family="monospace" font-size="11">ARCHITECTURE</text>
+  <text x="510" y="726" fill="#deddd9" font-family="monospace" font-size="15">React.js · TypeScript · REST API</text>
+</svg>

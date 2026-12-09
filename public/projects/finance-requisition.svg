@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <rect width="1200" height="900" fill="#0d0d0d"/>
+  <defs>
+    <radialGradient id="g3" cx="0.5" cy="0.1" r="0.75">
+      <stop offset="0%" stop-color="#6ee7b7" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#0d0d0d" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#g3)"/>
+
+  <!-- Main Dashboard -->
+  <rect x="90" y="100" width="1020" height="700" rx="28" fill="#141414" stroke="#282828" stroke-width="2"/>
+
+  <text x="146" y="166" fill="#e5a4af" font-family="monospace" font-size="13" letter-spacing="2.5">INTERNAL FINANCE OPERATIONS</text>
+  <text x="146" y="218" fill="#f0e9f0" font-family="sans-serif" font-size="34" font-weight="700">Finance Requisition System</text>
+
+  <!-- Approval Pipeline Flow -->
+  <rect x="146" y="264" width="908" height="148" rx="20" fill="#191919" stroke="#262626"/>
+  <text x="178" y="302" fill="#8a8986" font-family="monospace" font-size="11" letter-spacing="1.5">DIGITIZED APPROVAL PIPELINE</text>
+
+  <!-- Step 1 -->
+  <rect x="178" y="324" width="186" height="62" rx="14" fill="#222" stroke="#333"/>
+  <text x="271" y="352" fill="#f0e9f0" font-family="sans-serif" font-size="14" font-weight="600" text-anchor="middle">01 · Submit Request</text>
+  <text x="271" y="372" fill="#8a8986" font-family="monospace" font-size="11" text-anchor="middle">Department Lead</text>
+  <line x1="364" y1="355" x2="404" y2="355" stroke="#e5a4af" stroke-width="2" stroke-dasharray="4 4"/>
+
+  <!-- Step 2 -->
+  <rect x="404" y="324" width="186" height="62" rx="14" fill="#231a1c" stroke="#e5a4af" stroke-opacity="0.5"/>
+  <text x="497" y="352" fill="#f0e9f0" font-family="sans-serif" font-size="14" font-weight="600" text-anchor="middle">02 · Finance Audit</text>
+  <text x="497" y="372" fill="#e5a4af" font-family="monospace" font-size="11" text-anchor="middle">Budget Check</text>
+  <line x1="590" y1="355" x2="630" y2="355" stroke="#e5a4af" stroke-width="2" stroke-dasharray="4 4"/>
+
+  <!-- Step 3 -->
+  <rect x="630" y="324" width="186" height="62" rx="14" fill="#132a22" stroke="#10b981" stroke-opacity="0.45"/>
+  <text x="723" y="352" fill="#6ee7b7" font-family="sans-serif" font-size="14" font-weight="600" text-anchor="middle">03 · Approved</text>
+  <text x="723" y="372" fill="#6ee7b7" font-family="monospace" font-size="11" text-anchor="middle">Disbursement Ready</text>
+  <line x1="816" y1="355" x2="856" y2="355" stroke="#34d399" stroke-width="2" stroke-dasharray="4 4"/>
+
+  <!-- Step 4 -->
+  <rect x="856" y="324" width="168" height="62" rx="14" fill="#1c1c1c" stroke="#2c2c2c"/>
+  <text x="940" y="352" fill="#deddd9" font-family="sans-serif" font-size="14" font-weight="600" text-anchor="middle">04 · Ledger Log</text>
+  <text x="940" y="372" fill="#8a8986" font-family="monospace" font-size="11" text-anchor="middle">Audit Trail</text>
+
+  <!-- Two Bottom Panels -->
+  <rect x="146" y="446" width="540" height="300" rx="20" fill="#171717" stroke="#252525"/>
+  <text x="178" y="486" fill="#deddd9" font-family="monospace" font-size="12" letter-spacing="1.5">RECENT REQUISITIONS</text>
+
+  <rect x="176" y="510" width="480" height="58" rx="12" fill="#1f1f1f"/>
+  <text x="198" y="536" fill="#f0e9f0" font-family="sans-serif" font-size="14" font-weight="600">REQ-2048 · Production Hardware</text>
+  <text x="198" y="556" fill="#8a8986" font-family="monospace" font-size="11">Studio Ops · Approved</text>
+
+  <rect x="176" y="582" width="480" height="58" rx="12" fill="#1f1f1f"/>
+  <text x="198" y="608" fill="#f0e9f0" font-family="sans-serif" font-size="14" font-weight="600">REQ-2049 · Cloud Infrastructure Renewal</text>
+  <text x="198" y="628" fill="#e5a4af" font-family="monospace" font-size="11">IT Team · Pending Sign-off</text>
+
+  <rect x="176" y="654" width="480" height="58" rx="12" fill="#1f1f1f"/>
+  <text x="198" y="680" fill="#f0e9f0" font-family="sans-serif" font-size="14" font-weight="600">REQ-2050 · Vendor Settlement</text>
+  <text x="198" y="700" fill="#6ee7b7" font-family="monospace" font-size="11">Finance · Disbursed</text>
+
+  <!-- Right Panel: Monthly Bars -->
+  <rect x="714" y="446" width="340" height="300" rx="20" fill="#171717" stroke="#252525"/>
+  <text x="744" y="486" fill="#deddd9" font-family="monospace" font-size="12" letter-spacing="1.5">TURNAROUND SPEED</text>
+  <rect x="752" y="620" width="34" height="84" rx="8" fill="#2a2a2a"/>
+  <rect x="802" y="584" width="34" height="120" rx="8" fill="#2f2f2f"/>
+  <rect x="852" y="556" width="34" height="148" rx="8" fill="#3a2a2e"/>
+  <rect x="902" y="532" width="34" height="172" rx="8" fill="#e5a4af" fill-opacity="0.7"/>
+  <rect x="952" y="510" width="34" height="194" rx="8" fill="#e5a4af"/>
+</svg>

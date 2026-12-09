@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <rect width="1200" height="900" fill="#0d0d0d"/>
+  <defs>
+    <radialGradient id="wp1" cx="0.8" cy="0.2" r="0.75">
+      <stop offset="0%" stop-color="#e5a4af" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0d0d0d" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#wp1)"/>
+
+  <!-- Browser Window -->
+  <rect x="90" y="100" width="1020" height="700" rx="26" fill="#141414" stroke="#2a2a2a" stroke-width="2"/>
+  <rect x="90" y="100" width="1020" height="52" rx="26" fill="#181818"/>
+  <rect x="90" y="128" width="1020" height="24" fill="#181818"/>
+  <line x1="90" y1="152" x2="1110" y2="152" stroke="#252525"/>
+  <circle cx="128" cy="126" r="5.5" fill="#333"/>
+  <circle cx="148" cy="126" r="5.5" fill="#333"/>
+  <circle cx="168" cy="126" r="5.5" fill="#333"/>
+  <rect x="420" y="114" width="360" height="24" rx="12" fill="#111" stroke="#2a2a2a"/>
+  <text x="600" y="130" fill="#a09f9c" font-family="monospace" font-size="11" text-anchor="middle">providencelegalco.com</text>
+
+  <!-- Editorial Legal Header -->
+  <text x="150" y="218" fill="#e5a4af" font-family="monospace" font-size="12" letter-spacing="3">CORPORATE &amp; ADVISORY LAW</text>
+  <text x="150" y="284" fill="#f0e9f0" font-family="Georgia, serif" font-size="46" font-weight="700">Providence Legal Co.</text>
+  <text x="150" y="330" fill="#9a9996" font-family="sans-serif" font-size="17">Strategic legal counsel, corporate practice, and dispute resolution</text>
+  <line x1="150" y1="370" x2="1050" y2="370" stroke="#252525"/>
+
+  <!-- Practice Areas -->
+  <text x="150" y="420" fill="#8a8986" font-family="monospace" font-size="11" letter-spacing="2">PRACTICE AREAS</text>
+
+  <rect x="150" y="446" width="430" height="130" rx="16" fill="#191919" stroke="#272727"/>
+  <text x="180" y="492" fill="#f0e9f0" font-family="Georgia, serif" font-size="22">Corporate &amp; Commercial</text>
+  <text x="180" y="528" fill="#8a8986" font-family="sans-serif" font-size="13">Governance, contracts &amp; regulatory advisory</text>
+
+  <rect x="610" y="446" width="440" height="130" rx="16" fill="#191919" stroke="#272727"/>
+  <text x="640" y="492" fill="#f0e9f0" font-family="Georgia, serif" font-size="22">Litigation &amp; Arbitration</text>
+  <text x="640" y="528" fill="#8a8986" font-family="sans-serif" font-size="13">Representation across commercial disputes</text>
+
+  <rect x="150" y="600" width="430" height="130" rx="16" fill="#191919" stroke="#272727"/>
+  <text x="180" y="646" fill="#f0e9f0" font-family="Georgia, serif" font-size="22">Real Estate &amp; Property</text>
+  <text x="180" y="682" fill="#8a8986" font-family="sans-serif" font-size="13">Acquisitions, conveyancing &amp; structuring</text>
+
+  <rect x="610" y="600" width="440" height="130" rx="16" fill="#1d181a" stroke="#e5a4af" stroke-opacity="0.35"/>
+  <text x="640" y="646" fill="#f0e9f0" font-family="Georgia, serif" font-size="22">Book a Consultation</text>
+  <text x="640" y="682" fill="#e5a4af" font-family="monospace" font-size="12">Direct client intake &amp; practice directory →</text>
+</svg>

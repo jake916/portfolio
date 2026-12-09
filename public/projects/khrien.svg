@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <rect width="1200" height="900" fill="#0d0d0d"/>
+  <defs>
+    <radialGradient id="wk1" cx="0.2" cy="0.8" r="0.75">
+      <stop offset="0%" stop-color="#e5a4af" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0d0d0d" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#wk1)"/>
+
+  <!-- Browser Window -->
+  <rect x="90" y="100" width="1020" height="700" rx="26" fill="#141414" stroke="#2a2a2a" stroke-width="2"/>
+  <rect x="90" y="100" width="1020" height="52" rx="26" fill="#181818"/>
+  <rect x="90" y="128" width="1020" height="24" fill="#181818"/>
+  <line x1="90" y1="152" x2="1110" y2="152" stroke="#252525"/>
+  <circle cx="128" cy="126" r="5.5" fill="#333"/>
+  <circle cx="148" cy="126" r="5.5" fill="#333"/>
+  <circle cx="168" cy="126" r="5.5" fill="#333"/>
+  <rect x="460" y="114" width="280" height="24" rx="12" fill="#111" stroke="#2a2a2a"/>
+  <text x="600" y="130" fill="#a09f9c" font-family="monospace" font-size="11" text-anchor="middle">khrien.com</text>
+
+  <!-- Main Brand Layout -->
+  <text x="150" y="246" fill="#e5a4af" font-family="monospace" font-size="13" letter-spacing="3">OFFICIAL BRAND PLATFORM</text>
+  <text x="150" y="318" fill="#f0e9f0" font-family="sans-serif" font-size="56" font-weight="800">Khrien</text>
+  <text x="150" y="366" fill="#a09f9c" font-family="sans-serif" font-size="18">Modern web presence, service showcase, and digital ecosystem hub</text>
+
+  <rect x="150" y="408" width="174" height="44" rx="22" fill="#f0e9f0"/>
+  <text x="237" y="435" fill="#0b0b0b" font-family="sans-serif" font-size="13" font-weight="700" text-anchor="middle">Explore Khrien</text>
+
+  <!-- Bento Preview Cards -->
+  <rect x="150" y="494" width="440" height="242" rx="20" fill="#191919" stroke="#272727"/>
+  <text x="182" y="544" fill="#e5a4af" font-family="monospace" font-size="11" letter-spacing="2">BRAND &amp; SERVICES</text>
+  <text x="182" y="592" fill="#f0e9f0" font-family="sans-serif" font-size="24" font-weight="700">Structured Web Experience</text>
+  <text x="182" y="630" fill="#8a8986" font-family="sans-serif" font-size="14">Fast, responsive layout engineered for</text>
+  <text x="182" y="652" fill="#8a8986" font-family="sans-serif" font-size="14">clarity, conversion, and easy management.</text>
+
+  <rect x="616" y="494" width="434" height="242" rx="20" fill="#1d181a" stroke="#e5a4af" stroke-opacity="0.35"/>
+  <text x="648" y="544" fill="#e5a4af" font-family="monospace" font-size="11" letter-spacing="2">CONNECTED ECOSYSTEM</text>
+  <text x="648" y="592" fill="#f0e9f0" font-family="sans-serif" font-size="24" font-weight="700">Khrien + Academy</text>
+  <text x="648" y="630" fill="#a09f9c" font-family="sans-serif" font-size="14">Seamlessly bridges visitors to Khrien</text>
+  <text x="648" y="652" fill="#a09f9c" font-family="sans-serif" font-size="14">Academy courses and digital offerings.</text>
+</svg>

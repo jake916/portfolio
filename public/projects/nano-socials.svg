@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <rect width="1200" height="900" fill="#0d0d0d"/>
+  <defs>
+    <radialGradient id="g6" cx="0.75" cy="0.25" r="0.75">
+      <stop offset="0%" stop-color="#e5a4af" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#0d0d0d" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#g6)"/>
+
+  <rect x="90" y="100" width="1020" height="700" rx="28" fill="#141414" stroke="#2a2a2a" stroke-width="2"/>
+
+  <!-- Left Navigation -->
+  <text x="144" y="168" fill="#e5a4af" font-family="monospace" font-size="14" font-weight="700" letter-spacing="2">NANO SOCIALS</text>
+  <rect x="136" y="206" width="196" height="42" rx="12" fill="#21191b" stroke="#e5a4af" stroke-opacity="0.4"/>
+  <text x="158" y="232" fill="#f0e9f0" font-family="sans-serif" font-size="14" font-weight="600">Home Feed</text>
+  <text x="158" y="282" fill="#8a8986" font-family="sans-serif" font-size="14">Explore</text>
+  <text x="158" y="324" fill="#8a8986" font-family="sans-serif" font-size="14">Communities</text>
+  <text x="158" y="366" fill="#8a8986" font-family="sans-serif" font-size="14">Notifications</text>
+  <text x="158" y="408" fill="#8a8986" font-family="sans-serif" font-size="14">Profile</text>
+
+  <!-- Center Social Feed -->
+  <rect x="372" y="140" width="440" height="620" rx="22" fill="#181818" stroke="#262626"/>
+  <text x="404" y="182" fill="#f0e9f0" font-family="sans-serif" font-size="18" font-weight="700">Community Feed</text>
+  <line x1="372" y1="202" x2="812" y2="202" stroke="#242424"/>
+
+  <!-- Post 1 -->
+  <rect x="398" y="226" width="388" height="232" rx="16" fill="#1e1e1e" stroke="#2b2b2b"/>
+  <circle cx="434" cy="264" r="18" fill="#e5a4af" fill-opacity="0.3" stroke="#e5a4af"/>
+  <text x="466" y="260" fill="#f0e9f0" font-family="sans-serif" font-size="14" font-weight="600">Creator Studio</text>
+  <text x="466" y="278" fill="#7c7b78" font-family="monospace" font-size="11">@creator · 2m ago</text>
+  <rect x="418" y="302" width="348" height="106" rx="12" fill="#262022"/>
+  <text x="418" y="438" fill="#e5a4af" font-family="monospace" font-size="11">♥ 248   💬 34   ↗ Share</text>
+
+  <!-- Post 2 -->
+  <rect x="398" y="480" width="388" height="140" rx="16" fill="#1e1e1e" stroke="#2b2b2b"/>
+  <circle cx="434" cy="518" r="18" fill="#2d2d2d" stroke="#444"/>
+  <text x="466" y="514" fill="#f0e9f0" font-family="sans-serif" font-size="14" font-weight="600">Product Design Hub</text>
+  <text x="466" y="532" fill="#7c7b78" font-family="monospace" font-size="11">@designhub · 18m ago</text>
+  <rect x="418" y="556" width="320" height="12" rx="6" fill="#2b2b2b"/>
+  <rect x="418" y="580" width="230" height="12" rx="6" fill="#252525"/>
+
+  <!-- Post 3 -->
+  <rect x="398" y="642" width="388" height="94" rx="16" fill="#1e1e1e" stroke="#2b2b2b"/>
+  <rect x="418" y="670" width="260" height="12" rx="6" fill="#2d2d2d"/>
+  <rect x="418" y="694" width="180" height="12" rx="6" fill="#252525"/>
+
+  <!-- Mobile Preview Card on Right -->
+  <rect x="844" y="206" width="224" height="460" rx="30" fill="#121212" stroke="#333" stroke-width="2"/>
+  <rect x="920" y="222" width="72" height="6" rx="3" fill="#2a2a2a"/>
+  <text x="956" y="264" fill="#e5a4af" font-family="monospace" font-size="11" text-anchor="middle">RESPONSIVE UI</text>
+  <rect x="866" y="286" width="180" height="126" rx="14" fill="#1d1d1d"/>
+  <rect x="866" y="430" width="180" height="94" rx="14" fill="#1d1d1d"/>
+  <rect x="866" y="542" width="180" height="94" rx="14" fill="#1d1d1d"/>
+</svg>

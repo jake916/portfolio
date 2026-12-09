@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <rect width="1200" height="900" fill="#0d0d0d"/>
+  <defs>
+    <radialGradient id="bk1" cx="0.3" cy="0.25" r="0.8">
+      <stop offset="0%" stop-color="#e5a4af" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0d0d0d" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bk2" cx="0.82" cy="0.7" r="0.55">
+      <stop offset="0%" stop-color="#6ee7b7" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0d0d0d" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bk1)"/>
+  <rect width="1200" height="900" fill="url(#bk2)"/>
+
+  <!-- Web Application Window (Left/Center) -->
+  <rect x="80" y="110" width="760" height="620" rx="26" fill="#141414" stroke="#2a2a2a" stroke-width="2"/>
+  <rect x="80" y="110" width="760" height="50" rx="26" fill="#181818"/>
+  <rect x="80" y="136" width="760" height="24" fill="#181818"/>
+  <line x1="80" y1="160" x2="840" y2="160" stroke="#252525"/>
+  <circle cx="116" cy="135" r="5.5" fill="#333"/>
+  <circle cx="136" cy="135" r="5.5" fill="#333"/>
+  <circle cx="156" cy="135" r="5.5" fill="#333"/>
+  <rect x="310" y="123" width="300" height="24" rx="12" fill="#111" stroke="#2a2a2a"/>
+  <text x="460" y="139" fill="#a09f9c" font-family="monospace" font-size="11" text-anchor="middle">bentlabkids · web platform</text>
+
+  <!-- Web Hero -->
+  <text x="128" y="224" fill="#e5a4af" font-family="monospace" font-size="12" letter-spacing="2.5">MOBILE &amp; WEB PLATFORM</text>
+  <text x="128" y="278" fill="#f0e9f0" font-family="sans-serif" font-size="40" font-weight="800">BentlabKids</text>
+  <text x="128" y="316" fill="#a09f9c" font-family="sans-serif" font-size="16">Interactive STEM, creativity &amp; learning experiences for kids</text>
+
+  <!-- Web Module Cards -->
+  <rect x="128" y="356" width="310" height="156" rx="18" fill="#1b1718" stroke="#e5a4af" stroke-opacity="0.35"/>
+  <text x="154" y="396" fill="#e5a4af" font-family="monospace" font-size="11">INTERACTIVE LABS</text>
+  <text x="154" y="434" fill="#f0e9f0" font-family="sans-serif" font-size="20" font-weight="700">Guided Activities</text>
+  <text x="154" y="468" fill="#8a8986" font-family="sans-serif" font-size="13">Kid-friendly challenges &amp; progress</text>
+
+  <rect x="462" y="356" width="326" height="156" rx="18" fill="#191919" stroke="#272727"/>
+  <text x="488" y="396" fill="#6ee7b7" font-family="monospace" font-size="11">PARENT &amp; EDUCATOR HUB</text>
+  <text x="488" y="434" fill="#f0e9f0" font-family="sans-serif" font-size="20" font-weight="700">Web Dashboard</text>
+  <text x="488" y="468" fill="#8a8986" font-family="sans-serif" font-size="13">Synced profiles, milestones &amp; controls</text>
+
+  <!-- Progress Strip -->
+  <rect x="128" y="538" width="660" height="142" rx="18" fill="#181818" stroke="#252525"/>
+  <text x="156" y="578" fill="#8a8986" font-family="monospace" font-size="11">CROSS-PLATFORM ARCHITECTURE</text>
+  <text x="156" y="620" fill="#f0e9f0" font-family="sans-serif" font-size="22" font-weight="700">Unified Mobile App + Web Application</text>
+  <text x="156" y="652" fill="#8a8986" font-family="monospace" font-size="12">Shared Backend · Real-Time Sync · Kid-Safe UX</text>
+
+  <!-- Mobile App Device Frame (Right, Overlapping) -->
+  <rect x="810" y="180" width="310" height="610" rx="44" fill="#111111" stroke="#333333" stroke-width="3"/>
+  <rect x="920" y="200" width="90" height="8" rx="4" fill="#2a2a2a"/>
+
+  <!-- Mobile Header -->
+  <text x="844" y="254" fill="#e5a4af" font-family="monospace" font-size="11" letter-spacing="1.5">MOBILE APP</text>
+  <text x="844" y="288" fill="#f0e9f0" font-family="sans-serif" font-size="22" font-weight="700">BentlabKids</text>
+
+  <!-- Mobile Cards -->
+  <rect x="842" y="316" width="246" height="132" rx="20" fill="#21191b" stroke="#e5a4af" stroke-opacity="0.45"/>
+  <circle cx="884" cy="360" r="18" fill="#e5a4af" fill-opacity="0.22" stroke="#e5a4af"/>
+  <text x="862" y="416" fill="#f0e9f0" font-family="sans-serif" font-size="16" font-weight="700">Daily Quest</text>
+  <rect x="862" y="428" width="196" height="6" rx="3" fill="#2c2224"/>
+  <rect x="862" y="428" width="136" height="6" rx="3" fill="#e5a4af"/>
+
+  <rect x="842" y="468" width="246" height="118" rx="20" fill="#1a1a1a" stroke="#282828"/>
+  <text x="864" y="510" fill="#6ee7b7" font-family="monospace" font-size="11">BADGES &amp; REWARDS</text>
+  <text x="864" y="546" fill="#f0e9f0" font-family="sans-serif" font-size="18" font-weight="700">12 Stars Earned</text>
+
+  <rect x="842" y="606" width="246" height="118" rx="20" fill="#1a1a1a" stroke="#282828"/>
+  <text x="864" y="648" fill="#8a8986" font-family="monospace" font-size="11">SYNCED WITH WEB</text>
+  <text x="864" y="684" fill="#f0e9f0" font-family="sans-serif" font-size="16" font-weight="600">Continue Lesson →</text>
+</svg>

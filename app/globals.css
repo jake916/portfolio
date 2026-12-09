@@ -1,26 +1,186 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Fragment+Mono:ital@0;1&family=Instrument+Serif:ital@0;1&display=swap');
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  --font-sans: 'Bricolage Grotesque', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
+@layer base {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --canvas: #0b0b0b;
+    --surface: #141414;
+    --surface-hover: #1c1c1c;
+    --surface-elevated: #202020;
+    --border: #242424;
+    --border-hover: #383838;
+    --text-primary: #f0e9f0;
+    --text-secondary: #a09f9c;
+    --text-muted: #6e6d6a;
+    --accent-champagne: #e3caa6;
+    --accent-rose: #e5a4af;
+    --accent-emerald: #10b981;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: #0b0b0b;
+    color: #f0e9f0;
+    font-family: 'Bricolage Grotesque', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+
+  body {
+    background-color: #0b0b0b;
+    color: #f0e9f0;
+    font-family: 'Bricolage Grotesque', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    overflow-x: hidden;
+    min-height: 100vh;
+    selection-background-color: #e5a4af;
+    selection-color: #0b0b0b;
+  }
+
+  ::selection {
+    background-color: rgba(229, 164, 175, 0.3);
+    color: #ffffff;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+.font-serif-display {
+  font-family: 'Instrument Serif', Georgia, serif;
+}
+
+.font-mono-code {
+  font-family: 'Fragment Mono', monospace;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0b0b0b;
+}
+::-webkit-scrollbar-thumb {
+  background: #262626;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3f3f3f;
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.8;
+  }
+  50% {
+    transform: scale(1.3);
+    opacity: 0.3;
+  }
+}
+
+.animate-pulse-glow {
+  animation: pulseGlow 2.4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Print / PDF Export Styles for CV Page */
+@media print {
+  @page {
+    size: A4;
+    margin: 14mm 16mm;
+  }
+
+  html,
+  body,
+  .cv-page-wrapper {
+    background-color: #ffffff !important;
+    color: #111111 !important;
+    font-size: 11pt;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .cv-main {
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+  }
+
+  .cv-document {
+    max-width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  .cv-header,
+  .cv-section {
+    border-color: #d4d4d4 !important;
+    padding-bottom: 14pt !important;
+    margin-bottom: 14pt !important;
+  }
+
+  .cv-name {
+    color: #000000 !important;
+    font-size: 24pt !important;
+    line-height: 1.15 !important;
+  }
+
+  .cv-role {
+    color: #222222 !important;
+    font-size: 13pt !important;
+    margin-bottom: 8pt !important;
+  }
+
+  .cv-contact-row,
+  .cv-contact-row a {
+    color: #333333 !important;
+    font-size: 9pt !important;
+    text-decoration: none !important;
+  }
+
+  .cv-summary,
+  .cv-list {
+    color: #222222 !important;
+    font-size: 10pt !important;
+    line-height: 1.5 !important;
+  }
+
+  .cv-section-title {
+    color: #000000 !important;
+    font-size: 14pt !important;
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  .cv-subheading,
+  .cv-item-title {
+    color: #000000 !important;
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  .cv-item-subtitle {
+    color: #333333 !important;
+    font-weight: 600 !important;
+  }
+
+  .cv-card {
+    background-color: transparent !important;
+    border: 1px solid #dcdcdc !important;
+    border-radius: 8px !important;
+    padding: 10pt 12pt !important;
+    box-shadow: none !important;
+  }
+
+  .cv-avoid-break {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .cv-chip,
+  .cv-period {
+    background-color: #f5f5f5 !important;
+    color: #111111 !important;
+    border: 1px solid #cccccc !important;
+  }
 }

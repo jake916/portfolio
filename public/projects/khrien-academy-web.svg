@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <rect width="1200" height="900" fill="#0d0d0d"/>
+  <defs>
+    <radialGradient id="wka1" cx="0.75" cy="0.2" r="0.75">
+      <stop offset="0%" stop-color="#e5a4af" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#0d0d0d" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#wka1)"/>
+
+  <!-- Browser Window -->
+  <rect x="90" y="100" width="1020" height="700" rx="26" fill="#141414" stroke="#2a2a2a" stroke-width="2"/>
+  <rect x="90" y="100" width="1020" height="52" rx="26" fill="#181818"/>
+  <rect x="90" y="128" width="1020" height="24" fill="#181818"/>
+  <line x1="90" y1="152" x2="1110" y2="152" stroke="#252525"/>
+  <circle cx="128" cy="126" r="5.5" fill="#333"/>
+  <circle cx="148" cy="126" r="5.5" fill="#333"/>
+  <circle cx="168" cy="126" r="5.5" fill="#333"/>
+  <rect x="430" y="114" width="340" height="24" rx="12" fill="#111" stroke="#2a2a2a"/>
+  <text x="600" y="130" fill="#a09f9c" font-family="monospace" font-size="11" text-anchor="middle">academy.khrien.com</text>
+
+  <!-- Academy Storefront Hero -->
+  <text x="150" y="238" fill="#e5a4af" font-family="monospace" font-size="12" letter-spacing="3">ONLINE ACADEMY &amp; ENROLLMENT</text>
+  <text x="150" y="302" fill="#f0e9f0" font-family="sans-serif" font-size="44" font-weight="800">Khrien Academy Web</text>
+  <text x="150" y="344" fill="#a09f9c" font-family="sans-serif" font-size="17">Course discovery, cohort enrollment, and student onboarding portal</text>
+
+  <!-- Course Catalog Cards -->
+  <rect x="150" y="400" width="286" height="330" rx="20" fill="#191919" stroke="#272727"/>
+  <rect x="174" y="424" width="238" height="132" rx="14" fill="#231c1e"/>
+  <text x="174" y="594" fill="#e5a4af" font-family="monospace" font-size="11">TRACK 01</text>
+  <text x="174" y="624" fill="#f0e9f0" font-family="sans-serif" font-size="18" font-weight="700">Foundations Cohort</text>
+  <rect x="174" y="662" width="128" height="34" rx="17" fill="#f0e9f0"/>
+  <text x="238" y="684" fill="#0b0b0b" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">Enroll Now</text>
+
+  <rect x="458" y="400" width="286" height="330" rx="20" fill="#191919" stroke="#272727"/>
+  <rect x="482" y="424" width="238" height="132" rx="14" fill="#212121"/>
+  <text x="482" y="594" fill="#e5a4af" font-family="monospace" font-size="11">TRACK 02</text>
+  <text x="482" y="624" fill="#f0e9f0" font-family="sans-serif" font-size="18" font-weight="700">Applied Workshop</text>
+  <rect x="482" y="662" width="128" height="34" rx="17" fill="#242424" stroke="#363636"/>
+  <text x="546" y="684" fill="#f0e9f0" font-family="sans-serif" font-size="12" font-weight="600" text-anchor="middle">View Syllabus</text>
+
+  <rect x="766" y="400" width="286" height="330" rx="20" fill="#191919" stroke="#272727"/>
+  <rect x="790" y="424" width="238" height="132" rx="14" fill="#212121"/>
+  <text x="790" y="594" fill="#e5a4af" font-family="monospace" font-size="11">TRACK 03</text>
+  <text x="790" y="624" fill="#f0e9f0" font-family="sans-serif" font-size="18" font-weight="700">Certification Path</text>
+  <rect x="790" y="662" width="128" height="34" rx="17" fill="#242424" stroke="#363636"/>
+  <text x="854" y="684" fill="#f0e9f0" font-family="sans-serif" font-size="12" font-weight="600" text-anchor="middle">View Syllabus</text>
+</svg>

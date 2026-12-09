@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <rect width="1200" height="900" fill="#0d0d0d"/>
+  <defs>
+    <radialGradient id="wz1" cx="0.25" cy="0.2" r="0.75">
+      <stop offset="0%" stop-color="#e5a4af" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#0d0d0d" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#wz1)"/>
+
+  <!-- Browser Window -->
+  <rect x="90" y="100" width="1020" height="700" rx="26" fill="#141414" stroke="#2a2a2a" stroke-width="2"/>
+  <rect x="90" y="100" width="1020" height="52" rx="26" fill="#181818"/>
+  <rect x="90" y="128" width="1020" height="24" fill="#181818"/>
+  <line x1="90" y1="152" x2="1110" y2="152" stroke="#252525"/>
+  <circle cx="128" cy="126" r="5.5" fill="#333"/>
+  <circle cx="148" cy="126" r="5.5" fill="#333"/>
+  <circle cx="168" cy="126" r="5.5" fill="#333"/>
+  <rect x="400" y="114" width="400" height="24" rx="12" fill="#111" stroke="#2a2a2a"/>
+  <text x="600" y="130" fill="#a09f9c" font-family="monospace" font-size="11" text-anchor="middle">zerachildcarefoundation.com</text>
+
+  <!-- Hero Section -->
+  <text x="150" y="232" fill="#e5a4af" font-family="monospace" font-size="12" letter-spacing="2.5">NONPROFIT &amp; FOUNDATION</text>
+  <text x="150" y="294" fill="#f0e9f0" font-family="sans-serif" font-size="42" font-weight="700">Zera Childcare Foundation</text>
+  <text x="150" y="336" fill="#9e9d9a" font-family="sans-serif" font-size="17">Empowering vulnerable children through care, education &amp; community support</text>
+
+  <rect x="150" y="370" width="176" height="44" rx="22" fill="#f0e9f0"/>
+  <text x="238" y="397" fill="#0b0b0b" font-family="sans-serif" font-size="13" font-weight="700" text-anchor="middle">Support a Child</text>
+  <rect x="342" y="370" width="166" height="44" rx="22" fill="#1c1c1c" stroke="#333"/>
+  <text x="425" y="397" fill="#f0e9f0" font-family="sans-serif" font-size="13" font-weight="600" text-anchor="middle">Our Programs</text>
+
+  <!-- Impact Cards -->
+  <rect x="150" y="468" width="286" height="266" rx="20" fill="#191919" stroke="#272727"/>
+  <circle cx="198" cy="516" r="20" fill="#e5a4af" fill-opacity="0.18" stroke="#e5a4af"/>
+  <text x="178" y="576" fill="#f0e9f0" font-family="sans-serif" font-size="18" font-weight="700">Child Welfare</text>
+  <text x="178" y="606" fill="#8a8986" font-family="sans-serif" font-size="13">Safe spaces, nutrition, and</text>
+  <text x="178" y="626" fill="#8a8986" font-family="sans-serif" font-size="13">essential care programs.</text>
+
+  <rect x="458" y="468" width="286" height="266" rx="20" fill="#191919" stroke="#272727"/>
+  <circle cx="506" cy="516" r="20" fill="#6ee7b7" fill-opacity="0.14" stroke="#6ee7b7"/>
+  <text x="486" y="576" fill="#f0e9f0" font-family="sans-serif" font-size="18" font-weight="700">Education Access</text>
+  <text x="486" y="606" fill="#8a8986" font-family="sans-serif" font-size="13">Scholarships, learning kits,</text>
+  <text x="486" y="626" fill="#8a8986" font-family="sans-serif" font-size="13">and mentorship initiatives.</text>
+
+  <rect x="766" y="468" width="286" height="266" rx="20" fill="#191919" stroke="#272727"/>
+  <circle cx="814" cy="516" r="20" fill="#e5a4af" fill-opacity="0.18" stroke="#e5a4af"/>
+  <text x="794" y="576" fill="#f0e9f0" font-family="sans-serif" font-size="18" font-weight="700">Community Outreach</text>
+  <text x="794" y="606" fill="#8a8986" font-family="sans-serif" font-size="13">Volunteer drives, events,</text>
+  <text x="794" y="626" fill="#8a8986" font-family="sans-serif" font-size="13">and transparent giving.</text>
+</svg>
