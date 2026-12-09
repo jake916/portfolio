@@ -11,7 +11,7 @@ import { portfolioData } from "@/data/portfolioData";
 export default function WorksPage() {
   const [selectedCategory, setSelectedCategory] = useState("All");
 
-  const categories = ["All", "Softwares", "Website", "Designs", "Interfaces", "Videos"];
+  const categories = ["All", "Softwares", "Website"];
 
   const filteredProjects =
     selectedCategory === "All"

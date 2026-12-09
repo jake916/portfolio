@@ -7,18 +7,19 @@ import Footer from "@/components/Footer";
 import { portfolioData } from "@/data/portfolioData";
 
 export default function ContactPage() {
-  const [selectedTypes, setSelectedTypes] = useState(["Product Design"]);
+  const [selectedTypes, setSelectedTypes] = useState(["UI/UX"]);
   const [formData, setFormData] = useState({ name: "", email: "", timeline: "", message: "" });
   const [submitted, setSubmitted] = useState(false);
   const [openFaqIndex, setOpenFaqIndex] = useState(0);
 
   const projectTypes = [
-    "Product Design",
-    "Brand Identity",
-    "Website Design",
-    "Graphic Design",
-    "Creative Campaign",
-    "Other",
+    "UI/UX",
+    "Graphics Design",
+    "Branding",
+    "Software",
+    "Websites",
+    "Landing Page",
+    "Social Media Campaign Design",
   ];
 
   const toggleType = (type) => {
@@ -193,13 +194,25 @@ export default function ContactPage() {
 
               <div className="bg-[#141414] rounded-3xl p-6 sm:p-8 border border-[#222222]">
                 <span className="text-xs font-mono-code text-[#e5a4af] uppercase tracking-wider block mb-2">
-                  Studio Location
+                  Phone
+                </span>
+                <a
+                  href={`tel:${portfolioData.profile.phone.replace(/\s+/g, "")}`}
+                  className="text-lg font-semibold text-[#f0e9f0] hover:underline"
+                >
+                  {portfolioData.profile.phone}
+                </a>
+              </div>
+
+              <div className="bg-[#141414] rounded-3xl p-6 sm:p-8 border border-[#222222]">
+                <span className="text-xs font-mono-code text-[#e5a4af] uppercase tracking-wider block mb-2">
+                  Location
                 </span>
                 <p className="text-lg font-semibold text-[#f0e9f0]">
                   {portfolioData.profile.location}
                 </p>
                 <p className="text-xs text-[#a09f9c] mt-1">
-                  Central European Time (CET / UTC+1)
+                  Central Africa Time (CAT)
                 </p>
               </div>
 
