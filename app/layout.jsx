@@ -1,15 +1,25 @@
 import "./globals.css";
 
+const siteUrl = process.env.VERCEL_PROJECT_PRODUCTION_URL
+  ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+  : "https://portfolio-six-beta-dos7m4ppxh.vercel.app";
+
 export const metadata = {
-  title: "Nuria · Product Designer in Paris",
-  description: "Nuria is a Paris-based product designer crafting digital products, brand identities and websites for founders and teams who care about the details.",
-  icons: {
-    icon: "https://framerusercontent.com/images/uhkGP8Db3Oo1elIqlbJjP9Isl0.png",
-  },
+  metadataBase: new URL(siteUrl),
+  title: "Keji-Ayodeji Eniibukun",
+  description:
+    "Portfolio of Keji-Ayodeji Eniibukun — Full-Stack Software Developer building production software systems, web applications, and digital products.",
   openGraph: {
-    title: "Nuria · Product Designer in Paris",
-    description: "Nuria is a Paris-based product designer crafting digital products, brand identities and websites for founders and teams who care about the details.",
-    images: ["https://framerusercontent.com/images/BxLKkUmoZ4gGxtoX1aTMJKem4.jpg"],
+    title: "Keji-Ayodeji Eniibukun",
+    description:
+      "Portfolio of Keji-Ayodeji Eniibukun — Full-Stack Software Developer building production software systems, web applications, and digital products.",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Keji-Ayodeji Eniibukun",
+    description:
+      "Portfolio of Keji-Ayodeji Eniibukun — Full-Stack Software Developer building production software systems, web applications, and digital products.",
   },
 };
 
